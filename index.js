@@ -51,7 +51,7 @@ bookList.append(booksItems);
 const markup = books
   .map(
     ({ title }) =>
-      `<li><span>${title}</span><button type="button">View Details</button></li>`
+      `<li><h2>${title}</h2><button type="button">View Details</button></li>`
   )
   .join('');
 
